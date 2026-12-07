@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "tool": "Playwright C#",
+  "channel": "Web",
+  "case_indexes": [
+    1
+  ],
+  "required_credentials": []
+}
